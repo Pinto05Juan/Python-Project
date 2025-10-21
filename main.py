@@ -26,8 +26,21 @@ while(not fin):
                 print(f"Precio: {productos[i][PRECIO]}")
                 print("------------------------------")
         case 3:
-            #codigo para buscar un produto
-            pass
+            nombre_producto = input("Ingrese el nombre del producto a buscar: ").capitalize()
+            i = 0
+            encontrado = False
+            while(i < len(productos) and not encontrado):
+                if(nombre_producto == productos[i][NOMBRE]):
+                    print("------------------------------")
+                    print(f"Producto N ° {i}")
+                    print(f"Nombre: {productos[i][NOMBRE]}")
+                    print(f"Categoria: {productos[i][CATEGORIA]}")
+                    print(f"Precio: {productos[i][PRECIO]}")
+                    print("------------------------------")
+                    encontrado = True
+                i += 1    
+            if(not encontrado):
+                print("No se encontraron resultados")
         case 4:
             #codigo para eliminar un producto
             pass
